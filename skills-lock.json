@@ -1,0 +1,12 @@
+{
+  "version": 1,
+  "skills": {
+    "faceless": {
+      "source": "Side-Products/faceless-skill",
+      "ref": "main",
+      "sourceType": "github",
+      "skillPath": "SKILL.md",
+      "computedHash": "2d006b12eb503071e281c6ed94bc25e59abf927a33abde5f441bcd2739f6557e"
+    }
+  }
+}
