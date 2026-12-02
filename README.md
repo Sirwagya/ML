@@ -9,8 +9,24 @@ ML/
 ├── Assignments/
 │   └── NumPy_Practice_Notebook.ipynb
 ├── Datasets/                 # CSV files used by the notebooks
-└── Notes or Practice/        # class and practice notebooks
+├── notebooks/                # class and practice notebooks
+│   ├── numpy.ipynb
+│   ├── pandas.ipynb
+│   ├── pandas_basics.ipynb
+│   ├── pandas_revision.ipynb
+│   ├── matplotlib.ipynb
+│   ├── preprocessing_demo.ipynb
+│   ├── logistic_placement.ipynb
+│   ├── loan_practice.ipynb
+│   ├── scikit.ipynb
+│   ├── CV_and_ROC_AUC.ipynb
+│   ├── unsupervised.ipynb
+│   ├── Sep15.ipynb
+│   └── Sep16.ipynb
+└── README.md
 ```
+
+Most notebooks read data from `../Datasets/`, so keep `notebooks/` and `Datasets/` side by side.
 
 ## Notebooks
 
@@ -20,24 +36,25 @@ ML/
 | --- | --- |
 | `NumPy_Practice_Notebook.ipynb` | 14 NumPy questions built around a class mark sheet: building arrays, templates and sequences, filtering and shortlisting, revaluation updates, summaries, subject-wise and student-wise reports, grace marks and weightage, merging records, and cleaning and grading. |
 
-### Notes or Practice
+### notebooks/
 
 | Notebook | What it covers |
 | --- | --- |
 | `numpy.ipynb` | NumPy installation, arrays and a practice question set. |
 | `pandas.ipynb`, `pandas_basics.ipynb` | pandas basics. |
 | `pandas_revision.ipynb` | pandas revision with practice: first look, selecting, filtering and sorting. |
-| `matplotlip.ipynb` | Plotting with matplotlib and seaborn. |
+| `matplotlib.ipynb` | Plotting with matplotlib and seaborn. |
 | `preprocessing_demo.ipynb` | Step-by-step preprocessing on `placement.csv`: separating numeric and categorical columns, handling missing values, encoding, scaling, combining steps with `ColumnTransformer`, then train/test split, model fit, predictions and evaluation. |
-| `Logistic placement.ipynb` | Logistic regression for placement prediction: definition, formulas and sigmoid, then load, clean, split, scale, train, predict and check accuracy. |
+| `logistic_placement.ipynb` | Logistic regression for placement prediction: definition, formulas and sigmoid, then load, clean, split, scale, train, predict and check accuracy. |
 | `loan_practice.ipynb` | Practice exercise on loan approval: the same pipeline as above plus a confusion matrix and how to read it. |
+| `CV_and_ROC_AUC.ipynb` | Cross-validation (the single-split problem, K-Fold, `cross_val_score`) and ROC and AUC theory with a worked 10-student example, practice, a quiz and solutions. |
 | `scikit.ipynb` | scikit-learn practice using pandas, matplotlib and seaborn. |
 | `unsupervised.ipynb` | Unsupervised learning notebook using scikit-learn, SciPy, matplotlib and seaborn. |
 | `Sep15.ipynb`, `Sep16.ipynb` | Class notebooks from 15 and 16 September using NumPy, pandas, matplotlib, seaborn and scikit-learn. |
 
 ## Datasets
 
-`Titanic.csv`, `bike_resale.csv`, `bookings.csv`, `food_orders.csv`, `loan_approval.csv`, `mpg.csv`, `placement.csv`, `planets.csv`, `report.csv`, `smoker_summary.csv`, `spotify_dataset.csv`, `tested.csv`, `tip.csv`
+`Titanic.csv`, `bike_resale.csv`, `bookings.csv`, `food_orders.csv`, `loan_approval.csv`, `loan_approval 2.csv`, `mpg.csv`, `placement.csv`, `placement .csv`, `planets.csv`, `report.csv`, `smoker_summary.csv`, `spotify_dataset.csv`, `tested.csv`, `tip.csv`
 
 ## Tools
 
